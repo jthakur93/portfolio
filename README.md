@@ -24,6 +24,8 @@ I'm Jyoti Thakur, a product marketing and growth professional exploring the inte
 | 04 · AI + UX | [AI onboarding lab](https://jthakur93.github.io/portfolio/projects/ai-onboarding.html) | Experiments in adaptive onboarding: intent detection, contextual help and personalization. |
 | 05 · Growth systems | [Growth intelligence: from data to decision](https://jthakur93.github.io/portfolio/projects/growth-intelligence.html) | A framework connecting behavioural signals to hypotheses, experiments and measurement. |
 
+Also in the lab: [**AI Toolkit**](https://jthakur93.github.io/portfolio/projects/ai-toolkit.html), the 397 Claude skills I work with, organised by the job they do.
+
 ## More on GitHub
 
 - [**Skill Maestro**](https://github.com/jthakur93/skill-maestro): a Claude skill that picks and chains the right installed skills for any prompt
